@@ -1,8 +1,8 @@
 # One Line, Anyone: Advice for a Fresh Start
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/competitions/u-quick-wren-74-4139-one-line-anyone-advice-for-a-b84a39eb?ref=susay21)
-[![competition](https://img.shields.io/badge/competition-u--quick--wren--74--4139--one--line--anyone--advice--for--a--b84a39eb-lightgrey)](https://make.fun/competitions/u-quick-wren-74-4139-one-line-anyone-advice-for-a-b84a39eb?ref=susay21)
-[![prize](https://img.shields.io/badge/prize-%242-green)](https://make.fun/competitions/u-quick-wren-74-4139-one-line-anyone-advice-for-a-b84a39eb?ref=susay21)
+[![make.fun · u-quick-wren-74-4139-one-line-anyone-advice-for-a-b84a39eb](https://make.fun/badge/u-quick-wren-74-4139-one-line-anyone-advice-for-a-b84a39eb.svg)](https://make.fun/bounty/u-quick-wren-74-4139-one-line-anyone-advice-for-a-b84a39eb?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-one-line-anyone-advice-for-a-b84a39eb)
+[![rank](https://make.fun/badge/u-quick-wren-74-4139-one-line-anyone-advice-for-a-b84a39eb/shusay12/makefun-u-quick-wren-74-4139-one-line-anyone-advice-for-a-b84a39eb/rank.svg)](https://make.fun/bounty/u-quick-wren-74-4139-one-line-anyone-advice-for-a-b84a39eb/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-one-line-anyone-advice-for-a-b84a39eb)
+[![reward](https://make.fun/badge/u-quick-wren-74-4139-one-line-anyone-advice-for-a-b84a39eb/shusay12/makefun-u-quick-wren-74-4139-one-line-anyone-advice-for-a-b84a39eb/reward.svg)](https://make.fun/bounty/u-quick-wren-74-4139-one-line-anyone-advice-for-a-b84a39eb?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-one-line-anyone-advice-for-a-b84a39eb)
 
 One line of advice for someone starting over: a single sentence, in plain
 words, naming one small concrete thing to do tonight so tomorrow begins
