@@ -15,6 +15,10 @@ LINE = (
 
 
 def main() -> int:
+    # Gate self-check: the sealed scorer only accepts 1-120 characters.
+    if not (1 <= len(LINE) <= 120) or not LINE.strip():
+        sys.stderr.write("entry line fails the 1-120 character gate\n")
+        return 2
     out = os.environ.get("MAKEFUN_OUTPUT", "/output/entry.txt")
     try:
         os.makedirs(os.path.dirname(out) or ".", exist_ok=True)
