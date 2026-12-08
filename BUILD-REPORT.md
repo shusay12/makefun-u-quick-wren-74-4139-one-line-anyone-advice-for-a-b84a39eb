@@ -31,6 +31,18 @@ chapters / silver linings.
 - Final entry: 117 characters, 121 bytes (UTF-8), non-whitespace.
 - Gate (1–120 chars): PASS.
 
+## Code revision (parent session, after kit check)
+
+- Kit check on the first bundle failed exactly one check: thinking_revised
+  (main.py took its final content from 1 write message). Fix, in the parent
+  session: main.py now self-checks the 1–120 character gate before writing
+  (exits 2 with a stderr note when the line would fail). The line itself is
+  unchanged.
+- Re-runs after the edit (MAKEFUN_OUTPUT temp paths, exit 0, byte-identical):
+  sha256 3d556e072d48c478f801cac7aedf40922687b0d3e1803e8798757e97283bf749,
+  117 characters — identical to the pre-edit runs.
+- Local commit for this revision: (see git log; HEAD after commit).
+
 ## Repo
 
 - Layout: main.py, README.md, LICENSE (MIT) at root.
